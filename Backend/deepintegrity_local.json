@@ -1,0 +1,69 @@
+[
+  {
+    "content_type": "video",
+    "filename": "WhatsApp Video 2026-05-24 at 11.32.49 PM.mp4",
+    "verdict": "REAL",
+    "confidence": 45.57,
+    "timestamps": [
+      {
+        "start": 0.0,
+        "end": 0.55,
+        "confidence": 56.46
+      },
+      {
+        "start": 2.75,
+        "end": 3.3,
+        "confidence": 56.56
+      },
+      {
+        "start": 7.15,
+        "end": 7.71,
+        "confidence": 56.25
+      }
+    ],
+    "created_at": "2026-06-08T08:12:39.554576",
+    "user_id": null,
+    "_id": "a5eb02a7-e9d7-458a-99d5-f6a1c0a7d184"
+  },
+  {
+    "content_type": "video",
+    "filename": "WhatsApp Video 2026-05-24 at 11.32.49 PM.mp4",
+    "verdict": "REAL",
+    "confidence": 45.57,
+    "timestamps": [
+      {
+        "start": 0.0,
+        "end": 0.55,
+        "confidence": 56.46
+      },
+      {
+        "start": 2.75,
+        "end": 3.3,
+        "confidence": 56.56
+      },
+      {
+        "start": 7.15,
+        "end": 7.71,
+        "confidence": 56.25
+      }
+    ],
+    "created_at": "2026-06-08T08:10:35.988185",
+    "user_id": "41bd1ce7-7030-4223-8bf6-6ca125e32881",
+    "_id": "9321c691-f564-469c-a8f1-41eb1c12cebc"
+  },
+  {
+    "content_type": "video",
+    "filename": "fake-agotmizucf-0.mp4",
+    "verdict": "FAKE",
+    "confidence": 56.67,
+    "timestamps": [
+      {
+        "start": 0.0,
+        "end": 9.97,
+        "confidence": 56.67
+      }
+    ],
+    "created_at": "2026-06-07T13:10:57.390406",
+    "_id": "8a78041e-718f-4063-995f-9ba5d877e930"
+  }
+]

@@ -1,0 +1,8 @@
+.env
+*.h5
+*.pk1
+*.keras
+*.pkl
+node_modules/
+__pycache__/
+*.pyc
